@@ -1,0 +1,19 @@
+ create table Students 
+ (
+ id int,
+ name varchar(19),
+ age int ,
+ mark int
+ )
+ insert into students(id , name , age , mark)
+ values 
+ (2, "rao" , 20 , 81),
+  (3, "ajio" , 21 , 39),
+  (4, "raj" , 24 , 59);
+  
+  select name from students where mark > 80
+  select avg(mark) from students 
+  group by mark
+  select name from students 
+  order by mark 
+  desc limit 2
